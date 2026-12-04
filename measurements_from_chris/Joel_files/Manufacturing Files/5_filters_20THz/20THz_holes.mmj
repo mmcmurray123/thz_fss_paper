@@ -1,0 +1,23 @@
+{
+    "aperture": 12.0,
+    "units_per_row": 51,
+    "square_length": 0.0,
+    "square_width": 0.0,
+    "period": 9.7,
+    "kerf": 0.510526316,
+    "mesh_mode": "custom",
+    "custom_dxf_path": "20THz_holes_unitcell_mmj.dxf",
+    "custom_dxf_frame_layer": "FRAME",
+    "custom_dxf_width_microns": 9.7,
+    "invert_ablation": false,
+    "centerline": false,
+    "aperture_shape": "circle",
+    "power": null,
+    "power_uw": 3e-05,
+    "speed": null,
+    "laser_frequency_kHz": null,
+    "confocal": null,
+    "use_origin_as_job_center": false,
+    "vectorized": false,
+    "skip_beam_alignment": false
+}

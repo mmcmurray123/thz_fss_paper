@@ -1,0 +1,23 @@
+{
+    "aperture": 12.0,
+    "units_per_row": 29,
+    "square_length": 12.4,
+    "square_width": 1.5,
+    "period": 17.1,
+    "kerf": 1.005882353,
+    "mesh_mode": "crosses",
+    "custom_dxf_path": null,
+    "custom_dxf_frame_layer": "FRAME",
+    "custom_dxf_width_microns": null,
+    "invert_ablation": false,
+    "centerline": false,
+    "aperture_shape": "circle",
+    "power": null,
+    "power_uw": 3e-05,
+    "speed": null,
+    "laser_frequency_kHz": null,
+    "confocal": null,
+    "use_origin_as_job_center": false,
+    "vectorized": false,
+    "skip_beam_alignment": false
+}
