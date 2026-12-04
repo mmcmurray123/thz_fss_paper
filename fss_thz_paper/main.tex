@@ -1,0 +1,182 @@
+% ============================================================================
+% ACES Journal manuscript -- OUTLINE ONLY
+%
+% ACES Journal papers are two-column, IEEE-like: title, authors/affiliations,
+% Abstract, Index Terms, Roman-numeral sections, Acknowledgment, IEEE-style
+% references, author biographies. IEEEtran is a stand-in here; swap in the
+% official ACES template class/style from the ACES website before submission.
+% ============================================================================
+\documentclass[journal]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{siunitx}
+\usepackage{xcolor}
+
+% Visible TODO markers (red in the PDF). Remove before submission.
+\newcommand{\TODO}[1]{{\color{red}\textbf{TODO:} #1}}
+
+\begin{document}
+
+\title{Adjoint Method of Optimization Applied to Multi-Layered Terahertz Frequency Selective Surfaces (FSS) Fabricated through Laser Ablation Using Periodic Method of Moments (PMM)}
+
+\author{%
+  Matthew~McMurray,~\IEEEmembership{Student Member},
+  Stephen~M.~Schultz,
+  and~Ryan~M.~Camacho%
+  \thanks{M.~McMurray, S.~M.~Schultz, and R.~M.~Camacho are with the
+  Department of Electrical and Computer Engineering, Brigham Young University,
+  Provo, UT 84602 USA (e-mail: mcmurram@byu.edu; schultz@ee.byu.edu;
+  camacho@byu.edu).}%
+  \thanks{TODO: funding.}%
+}
+
+\maketitle
+
+% ----------------------------------------------------------------------------
+\begin{abstract}
+We demonstrate an implementaion of the adjoint method for Optimization for
+the periodic method of moments. We realize topology optimized designs made
+through direct write laser ablation laser ablation. We discuss the limits
+of optimization for all of frequencies spanning 1 to 20 THz, and demonstrate
+results across the band. Cost functions for optimized constrained by an agreed upon
+set of Design Rule Check (DRC) constraints. We also explore the need to simulate finite width 
+frequency selective surfaces in high frequency regimes, and extend the PMM solver to handle this. 
+\end{abstract}
+
+\begin{IEEEkeywords}
+\TODO{Index terms.}
+\end{IEEEkeywords}
+
+% ----------------------------------------------------------------------------
+\section{Introduction}
+\TODO{Motivation: THz FSS filters (applications, 1--20~THz).}
+
+\TODO{Prior work: FSS analysis with the periodic method of moments (PMM).
+FSS theory and design~\cite{munk:00}.}
+
+\TODO{Prior work: adjoint / topology optimization in EM and photonics.
+Adjoint design of metal mesh THz filters~\cite{elsh:19}.
+Shape calculus / adjoint inverse design in photonics~\cite{mill:12}.
+Large-scale topology optimization~\cite{hamm:22}.}
+
+\TODO{Prior work: THz filters made by laser ablation.}
+
+\TODO{Gap: no adjoint optimization for PMM; finite-width effects at high frequency.}
+
+\TODO{Contributions list: (1) adjoint method for PMM; (2) topology-optimized
+designs fabricated by direct-write laser ablation; (3) limits of optimization
+across 1--20~THz; (4) finite-width FSS extension of the PMM solver.}
+
+\TODO{Paper organization.}
+
+% ----------------------------------------------------------------------------
+\section{Analysis Method}
+\subsection{Periodic Method of Moments}
+\TODO{PMM formulation (impedance matrix, Floquet modes, multi-layer cascade).
+PSSFSS~\cite{simo:24}.}
+
+\TODO{Insert figure: unit cell and multi-layer stack geometry.}
+
+\subsection{Material and Substrate Models}
+\TODO{Copper conductivity / surface impedance at THz.}
+
+\TODO{Insert table: substrate and material properties.}
+
+\subsection{Finite-Width FSS Extension}
+\TODO{Why finite width matters at high frequency.}
+
+\TODO{Formulation of the finite-width extension to the PMM solver.}
+
+\TODO{Insert figure: finite-width vs infinite periodic transmission.}
+
+\subsection{Convergence and Validation}
+\TODO{Insert figure: convergence vs mesh density and number of Floquet modes.}
+
+\TODO{Validation against a reference solver or published results.}
+
+% ----------------------------------------------------------------------------
+\section{Adjoint Optimization}
+\subsection{Adjoint Sensitivity for the PMM}
+\TODO{Derivation of the S-parameter gradient using one adjoint (transpose) solve.}
+
+\subsection{Design Parameterization}
+\TODO{Topology (pixel/density) parameterization, filtering and projection.}
+
+\subsection{Cost Functions}
+\TODO{Cost function definitions (passband / stopband objectives).}
+
+\subsection{Design Rule Check (DRC) Constraints}
+\TODO{Insert table: DRC constraints (minimum feature, minimum gap, minimum bridge, \dots).}
+
+\TODO{How DRC constraints are enforced during optimization.}
+
+\subsection{Gradient Verification}
+\TODO{Insert figure/table: adjoint gradient vs finite-difference gradient.}
+
+\subsection{Optimization Algorithm}
+\TODO{Optimizer, stopping criteria.}
+
+\TODO{Insert figure: cost function vs iteration.}
+
+% ----------------------------------------------------------------------------
+\section{Optimized Designs}
+\subsection{Design Targets}
+\TODO{Insert table: target passbands / stopbands across 1--20~THz.}
+
+\subsection{Optimized Topologies}
+\TODO{Insert figure: optimized unit cells across the band.}
+
+\subsection{Transmission and Reflection Spectra}
+\TODO{Insert transmission graphs.}
+
+\TODO{Insert reflection graphs.}
+
+\subsection{Limits of Optimization Across 1--20 THz}
+\TODO{Insert figure: achievable performance vs frequency.}
+
+\TODO{Discuss limiting factors (DRC feature size vs wavelength, losses, substrate).}
+
+\subsection{Substrate and Multi-Layer Effects}
+\TODO{Insert figure: effect of substrate / layer count on response.}
+
+% ----------------------------------------------------------------------------
+\section{Fabrication and Measurement}
+\subsection{Direct-Write Laser Ablation}
+\TODO{Fabrication process (Nielson Scientific).}
+
+\TODO{Insert figure: microscope / SEM images of fabricated filters.}
+
+\TODO{Insert table: designed vs fabricated dimensions.}
+
+\subsection{Measurement Setup}
+\TODO{Insert figure: THz measurement setup.}
+
+\subsection{Comparison with Simulation}
+\TODO{Insert measured vs simulated transmission graphs.}
+
+\TODO{Discuss discrepancies.}
+
+% ----------------------------------------------------------------------------
+\section{Discussion}
+\TODO{Discussion.}
+
+% ----------------------------------------------------------------------------
+\section{Conclusion}
+\TODO{Conclusion.}
+
+% ----------------------------------------------------------------------------
+\section*{Acknowledgment}
+\TODO{Acknowledgment.}
+
+% ----------------------------------------------------------------------------
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+% ----------------------------------------------------------------------------
+% Author biographies (required by ACES for regular papers)
+\begin{IEEEbiographynophoto}{Matthew McMurray}
+\TODO{Biography.}
+\end{IEEEbiographynophoto}
+
+\end{document}
